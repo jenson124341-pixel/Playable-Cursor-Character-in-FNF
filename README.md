@@ -3,6 +3,9 @@
 ⚠️ PHOTOSENSITIVITY / FLASHING LIGHTS WARNING:
 During fast or note-heavy charts, Cursor spawns rapid, brightly coloured moving afterimages (noteColouredTrails) that may trigger seizures for people with photosensitive epilepsy. Set noteColouredTrails = false (or enableMouseTrails = false) at the top of scripts/cursor.lua to turn them off. (If Flashing Lights are turned off in your engine's Options, coloured trails disable automatically.)
 
+Remasters & Ports Allowed!
+Feel free to make remasters, reskins, custom weeks, or ports of Playable Cursor as long as you credit Jenson124 / JensonModder124 (and link back to the original mod page)!
+
 Features
 
 • Full Base-Game Auto-Load: Automatically replaces Boyfriend across Weeks 1–7 and Weekend 1 (including Normal, Erect, Nightmare, and Pico Mix stages!).
@@ -23,3 +26,4 @@ Installation
 Credits
 
 • Jenson124 / JensonModder124 – Creator, Pixel Art Sprites, Icons & Mod Packaging
+Google Gemini - Main Coder and README formatter
